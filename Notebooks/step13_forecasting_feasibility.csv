@@ -1,0 +1,7 @@
+Assessment_Item,Assessment
+Observed periods,Six monthly periods
+Frequency,Monthly
+Historical coverage,Very limited
+Seasonality estimation,Not reliably identifiable from six points
+Reliable ARIMA/seasonal forecasting,Not recommended with only six aggregate observations
+Customer-level future default forecasting,Not supported as a robust time-series task by this dataset alone

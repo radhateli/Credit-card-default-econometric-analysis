@@ -1,0 +1,8 @@
+Metric,Value
+Observations,30000.0
+Parameters,17.0
+Matrix Rank,17.0
+Condition Number,372.42638691927147
+SSE,4529.932435739803
+Matrix R-squared,0.12348489574775035
+Statsmodels R-squared,0.12348489574775035

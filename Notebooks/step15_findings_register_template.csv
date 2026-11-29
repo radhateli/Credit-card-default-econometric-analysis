@@ -1,0 +1,8 @@
+Research_Area,Evidence_To_Quote,Interpretation,Limitation
+Descriptive statistics and correlation,Insert actual descriptive statistics/correlation values from Step 7,Describe the observed distribution and pairwise associations,Correlation does not establish causality
+LPM and diagnostic tests,Insert Step 8 coefficients and Step 9 robust inference/diagnostic results,"Explain direction, magnitude and statistical evidence",LPM fitted values may fall outside 0–1; account for heteroskedasticity
+Logit and Probit,Insert Step 10 AMEs and model comparison metrics,Explain probability-scale associations and predictive fit,Associational results; check common sample before comparison
+Matrix-based OLS,"Insert Step 11 coefficient difference, rank and condition number",Explain numerical verification of the OLS solution,Mathematical verification does not establish causal validity
+Customer segmentation,"Insert chosen K, segment sizes, profiles and observed default rates",Describe behavioural differences among customer groups,Exploratory clusters; check stability and avoid target leakage
+Time-pattern analysis,Insert six-period bill/payment/repayment trends,Describe historical movement across available periods,Only six periods; no reliable long-term forecast
+Machine learning,Insert Step 14 test metrics and cross-validation results,Compare predictive discrimination and default-class detection,Random holdout evaluation is not future-time validation

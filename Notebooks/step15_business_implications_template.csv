@@ -1,0 +1,5 @@
+Potential_Implication,Evidence_Required,Status
+Prioritize monitoring of customers with repeated repayment delays,Step 7/8/10 repayment-status findings and Step 12 segment profiles,Pending evidence review
+Review credit exposure alongside utilization and payment behaviour,Step 8/10 estimates and Step 12 segment profiles,Pending evidence review
+"Use model scores as decision-support signals, not automatic credit decisions","Step 10/14 holdout performance, calibration and fairness assessment",Pending further validation
+Collect longer customer-level history before deploying forecasting,Step 13 forecasting feasibility assessment,Data limitation to disclose

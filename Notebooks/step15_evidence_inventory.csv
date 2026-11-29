@@ -1,0 +1,14 @@
+Analysis,Output_Available
+Correlation analysis,False
+Logit/Probit model fit,True
+Logit/Probit test performance,True
+LPM/Logit/Probit comparison,True
+Logit average marginal effects,True
+Probit average marginal effects,True
+Matrix OLS verification,True
+Customer segmentation,True
+Cluster selection,True
+Historical time patterns,True
+Forecasting feasibility,True
+Machine-learning test performance,True
+Machine-learning cross-validation,True
